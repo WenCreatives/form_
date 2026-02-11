@@ -1,0 +1,15 @@
+# Don't commit credentials
+config.php
+
+# Composer
+vendor/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
